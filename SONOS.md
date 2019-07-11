@@ -1,4 +1,4 @@
-# Audio Player with SONOS playback (v.2.4)
+# SONOS playback Audio Player add-on 
 
 _Do you like this Feature? Please [support](https://github.com/Rello/audioplayer/wiki/Donate) the continuous updates with a little appreciation_
 ***
